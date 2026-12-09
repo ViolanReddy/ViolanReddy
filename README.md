@@ -15,12 +15,35 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm Violan, a Junior Software Engineer, Creative programmer and AI enthusiast.
+# Hi there, I'm Violan! 👋
 
-I have an obsession with Frontend design, Products that look effortless because someone sweated the details.
-I'm inspired by Apple's approach to design, every pixel intentional, every interaction obvious, nothing there that doesnt need to be.
-I don`t just want to write code. I want to build scalable products that people enjoy using, interfaces that are clean, fast and quietly beautiful.
- My north star: if a user has to think about how to use it, I haven't finished the job yet.
-The idea "IT JUST WORKS" is actually the hardest thing to build.
+![Banner Image](https://assets3.thrillist.com/v1/image/2864124/792x528/scale;webp=auto;jpeg_quality=60;progressive.jpg)
 
-When i'm not Coding, you can find me drinking an espresso, listening to music, playing video games and spending quality time in nature. 
+## About Me 🚀
+
+I'm a passionate **Software Engineer** with experience in **C#, Python, JavaScript, HTML, CSS and React.js**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+
+- 🌱 Currently learning: **Next.js and AI Agents**
+- 🔭 Working on: **Building Generative AI projects**
+- 🌍 Languages: **English**
+- 📫 How to reach me: **violanreddy24@gmail.com**
+- ⚡ Fun fact: **Caffeine & Code = happy me👾**
+
+## My Skills 🧠
+
+![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-7355DD?style=for-the-badge&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+
+
+## Get in Touch 📬
+
+- **[Personal Website / Blog]**(coming soon...)
+- **[LinkedIn]**(your_linkedin_profile_link)
+  
+
+
